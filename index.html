@@ -2,10 +2,10 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Download File</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>OneDrive Style Download</title>
 
-  <!-- Font Awesome -->
+  <!-- Icons -->
   <link
     rel="stylesheet"
     href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
@@ -16,7 +16,7 @@
       margin: 0;
       padding: 0;
       box-sizing: border-box;
-      font-family: Arial, sans-serif;
+      font-family: "Segoe UI", Arial, sans-serif;
     }
 
     body {
@@ -24,65 +24,88 @@
       display: flex;
       justify-content: center;
       align-items: center;
-      background: #f1f3f4;
+      background: #f3f2f1;
     }
 
-    .download-card {
-      width: 360px;
-      background: white;
-      border: 1px solid #dadce0;
-      border-radius: 8px;
-      padding: 32px 28px;
+    .card {
+      width: 390px;
+      background: #ffffff;
+      border: 1px solid #e1dfdd;
+      border-radius: 2px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+      overflow: hidden;
+    }
+
+    .top-bar {
+      height: 6px;
+      background: #0078d4;
+    }
+
+    .content {
+      padding: 34px 32px;
       text-align: center;
-      box-shadow: 0 1px 3px rgba(0,0,0,0.12);
     }
 
-    .file-icon {
+    .doc-icon {
       margin-bottom: 18px;
-      animation: fadeDown 0.9s ease;
+      animation: fadeDown 0.8s ease;
     }
 
-    .file-icon img {
-      width: 52px;
-      height: 52px;
+    .doc-icon img {
+      width: 46px;
+      height: 46px;
       object-fit: contain;
     }
 
-    h2 {
+    h1 {
       font-size: 22px;
-      color: #202124;
-      margin-bottom: 10px;
-      font-weight: 500;
+      font-weight: 600;
+      color: #323130;
+      margin-bottom: 12px;
     }
 
-    .file-info {
-      font-size: 14px;
-      color: #5f6368;
-      margin-bottom: 28px;
-      line-height: 1.5;
+    .file-name {
+      font-size: 15px;
+      color: #605e5c;
+      margin-bottom: 4px;
+    }
+
+    .file-size {
+      font-size: 13px;
+      color: #8a8886;
+      margin-bottom: 30px;
     }
 
     .download-btn {
+      width: 100%;
       display: inline-flex;
+      justify-content: center;
       align-items: center;
       gap: 10px;
-      background: #1a73e8;
+      padding: 12px;
+      background: #0078d4;
       color: white;
       text-decoration: none;
-      padding: 12px 20px;
-      border-radius: 4px;
-      font-size: 14px;
-      transition: background 0.2s ease;
+      font-size: 15px;
+      font-weight: 500;
+      border-radius: 2px;
+      transition: background 0.15s ease;
     }
 
     .download-btn:hover {
-      background: #1765cc;
+      background: #106ebe;
+    }
+
+    .footer {
+      margin-top: 22px;
+      font-size: 12px;
+      color: #8a8886;
     }
 
     @keyframes fadeDown {
       from {
         opacity: 0;
-        transform: translateY(-18px);
+        transform: translateY(-15px);
       }
       to {
         opacity: 1;
@@ -93,32 +116,43 @@
 </head>
 <body>
 
-  <div class="download-card">
+  <div class="card">
 
-    <div class="file-icon">
-      <img
-        src="https://cdn-icons-png.flaticon.com/512/337/337946.png"
-        alt="File Icon"
-      />
+    <div class="top-bar"></div>
+
+    <div class="content">
+
+      <div class="doc-icon">
+        <img
+          src="https://cdn-icons-png.flaticon.com/512/281/281760.png"
+          alt="DOCX File"
+        />
+      </div>
+
+      <h1>Download file</h1>
+
+      <div class="file-name">
+        Employee_Report.docx
+      </div>
+
+      <div class="file-size">
+        Microsoft Word Document • 1.8 MB
+      </div>
+
+      <a
+        class="download-btn"
+        href="https://raw.githubusercontent.com/Peterne33/ideal-spoon/refs/heads/main/work.png"
+        download
+      >
+        <i class="fa-solid fa-download"></i>
+        Download
+      </a>
+
+      <div class="footer">
+        Shared securely via OneDrive
+      </div>
+
     </div>
-
-    <h2>Download File</h2>
-
-    <div class="file-info">
-      report_2026.pdf<br>
-      PDF Document • 2.4 MB
-    </div>
-
-    <!-- CHANGE THE URL BELOW -->
-    <a
-      class="download-btn"
-      href="https://raw.githubusercontent.com/Peterne33/ideal-spoon/refs/heads/main/work.png"
-      download
-    >
-      <i class="fa-solid fa-download"></i>
-      Download
-    </a>
-
   </div>
 
 </body>
